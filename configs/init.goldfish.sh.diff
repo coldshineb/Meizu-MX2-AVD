@@ -1,0 +1,13 @@
+--- a/system/etc/init.goldfish.sh
++++ b/system/etc/init.goldfish.sh
+@@ -1,4 +1,10 @@
+ #!/system/bin/sh
++
++mount -o bind /system/etc/ranchu_proc_version /proc/version
++if [ -b /dev/block/vdd ]; then
++    mount -t vfat -o rw,uid=1000,gid=1015,fmask=0002,dmask=0002 /dev/block/vdd /mnt/sdcard 2>/dev/null
++fi
++setprop EXTERNAL_STORAGE_STATE mounted
+ 
+ # Setup networking when boot starts
+ ifconfig eth0 10.0.2.15 netmask 255.255.255.0 up

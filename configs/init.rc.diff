@@ -1,0 +1,29 @@
+--- a/init.rc
++++ b/init.rc
+@@ -34,7 +34,7 @@
+     export ANDROID_DATA /data
+     export ASEC_MOUNTPOINT /mnt/asec
+     export LOOP_MOUNTPOINT /mnt/obb
+-    export BOOTCLASSPATH /system/framework/core.jar:/system/framework/core-junit.jar:/system/framework/bouncycastle.jar:/system/framework/ext.jar:/system/framework/framework.jar:/system/framework/android.policy.jar:/system/framework/services.jar:/system/framework/apache-xml.jar
++    export BOOTCLASSPATH /system/framework/core.jar:/system/framework/core-junit.jar:/system/framework/bouncycastle.jar:/system/framework/ext.jar:/system/framework/framework.jar:/system/framework/framework2.jar:/system/framework/android.policy.jar:/system/framework/services.jar:/system/framework/apache-xml.jar
+ 
+ # Backward compatibility
+     symlink /system/etc /etc
+@@ -176,6 +176,17 @@
+ 
+     # create basic filesystem structure
+     mkdir /data/misc 01771 system misc
++    # Flyme 2.5.2 theme & samba dirs (numeric UID/GID 2003 = theme)
++    mkdir /data/mtheme 0771 2003 2003
++    chown 2003 2003 /data/mtheme
++    chmod 0771 /data/mtheme
++    mkdir /data/system/samba 0775 system system
++    mkdir /data/misc/samba 0775 system system
++    mkdir /data/misc/samba/lib 0775 system system
++    mkdir /data/misc/samba/private 0775 system system
++    mkdir /data/misc/samba/tmp 0775 system system
++    mkdir /data/misc/samba/var 0775 system system
++
+     mkdir /data/misc/bluetoothd 0770 bluetooth bluetooth
+     mkdir /data/misc/bluetooth 0770 system system
+     mkdir /data/misc/keystore 0700 keystore keystore

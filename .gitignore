@@ -1,0 +1,27 @@
+# Official Meizu ROM / firmware archives
+*.bin
+*.zip
+*.apk
+*.dex
+*.jar
+*.so
+
+# Android Emulator binaries, SDK system images & AVD runtime disks
+emulator_v30/
+emulator_v28/
+sdk_mini/
+avd_home/
+work/
+
+# Build / debug logs & temp artifacts
+*.img
+*.qcow2
+*.log
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
