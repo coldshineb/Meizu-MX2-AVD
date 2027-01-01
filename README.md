@@ -3,6 +3,8 @@
 将魅族 **MX2**（`M040`，Android `4.1.1` / `SDK 16` / `JRO03H`，`Flyme OS 2.5.2 (A12328)`）官方系统迁移至 4 核 x86 硬件虚拟化，运行在 Windows Android Emulator（`v30.2.2`，`build_id 6885378`，QEMU2 `ranchu` + GVM/AEHD + `angle_indirect`）上的适配源码、构建脚本、配置与启动器。
 
 > **版权说明**：本仓库不包含魅族官方 ROM、Google 模拟器二进制程序、内核或系统镜像，仅提供开源原生 x86 替换源码、补丁脚本、配置模板与文档。
+>
+> **Flyme 3 适配**：参见 [docs/FLYME3.md](docs/FLYME3.md) 与 [启动魅族MX2_Flyme3.bat](启动魅族MX2_Flyme3.bat)。
 
 ## 效果截图
 
