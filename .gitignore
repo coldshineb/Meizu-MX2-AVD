@@ -12,6 +12,7 @@ emulator_v28/
 sdk_mini/
 avd_home/
 work/
+work_flyme3/
 
 # Build / debug logs & temp artifacts
 *.img
