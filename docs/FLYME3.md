@@ -6,13 +6,9 @@
 
 ## 效果截图
 
-| Flyme 3 桌面 | 锁屏 | 系统设置 | 关于手机 |
-| :---: | :---: | :---: | :---: |
-| ![Flyme 3 桌面](screenshots/flyme3/home.png) | ![锁屏](screenshots/flyme3/lockscreen.png) | ![系统设置](screenshots/flyme3/settings.png) | ![关于手机](screenshots/flyme3/about.png) |
-
-| 存储容量 | 虚拟 WLAN（`AndroidWifi`） | 魅族浏览器 | Minecraft PE 0.14.3（ARMv7） |
-| :---: | :---: | :---: | :---: |
-| ![存储容量](screenshots/flyme3/storage.png) | ![虚拟 WLAN](screenshots/flyme3/wlan.png) | ![魅族浏览器](screenshots/flyme3/browser.png) | ![Minecraft PE 0.14.3](screenshots/flyme3/mcpe.png) |
+| Flyme 3 桌面 | 锁屏 | 系统设置 | 关于手机 | 存储容量 |
+| :---: | :---: | :---: | :---: | :---: |
+| ![Flyme 3 桌面](screenshots/flyme3/home.png) | ![锁屏](screenshots/flyme3/lockscreen.png) | ![系统设置](screenshots/flyme3/settings.png) | ![关于手机](screenshots/flyme3/about.png) | ![存储容量](screenshots/flyme3/storage.png) |
 
 ## 新增文件结构
 
